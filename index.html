@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Namrat | Personal Website</title>
+
+  <style>
+    /* -------- RESET -------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Sarabun", sans-serif;
+    }
+
+    body {
+      background-color: #f8f8f8;
+      color: #333;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    /* -------- HEADER -------- */
+    header {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      background-color: #ffffffd9;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 60px;
+      z-index: 1000;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: #222;
+    }
+
+    .logo img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: #444;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #d4af37;
+    }
+
+    /* -------- HERO SECTION -------- */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(to bottom right, #ffffff, #f3f3f3);
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      color: #222;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #666;
+      margin-top: 15px;
+      max-width: 600px;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 10px 25px;
+      background-color: #d4af37;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 1rem;
+    }
+
+    .btn:hover {
+      background-color: #b7950b;
+    }
+
+    /* -------- ABOUT SECTION -------- */
+    section {
+      max-width: 900px;
+      margin: 100px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      color: #222;
+      text-align: center;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: #d4af37;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    p {
+      color: #555;
+      font-size: 1.05rem;
+      text-align: center;
+    }
+
+    /* -------- PROFILE IMAGE -------- */
+    .profile-photo {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 25px;
+    }
+
+    .profile-photo img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #d4af37;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .profile-photo img:hover {
+      transform: scale(1.05);
+    }
+
+    /* -------- CONTACT SECTION -------- */
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 30px;
+    }
+
+    label {
+      margin-top: 10px;
+      font-weight: 500;
+    }
+
+    input, textarea {
+      width: 100%;
+      max-width: 500px;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    button[type="submit"] {
+      margin-top: 20px;
+      padding: 10px 25px;
+      background-color: #d4af37;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #b7950b;
+    }
+
+    /* -------- FOOTER -------- */
+    footer {
+      text-align: center;
+      padding: 30px;
+      background-color: #fff;
+      color: #555;
+      font-size: 0.9rem;
+      border-top: 1px solid #eee;
+    }
+
+    /* -------- RESPONSIVE -------- */
+    @media (max-width: 768px) {
+      header {
+        padding: 15px 20px;
+      }
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .hero p {
+        font-size: 1rem;
+      }
+      .profile-photo img {
+        width: 140px;
+        height: 140px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ---------- HEADER ---------- -->
+  <header>
+    <div class="logo">
+      <img src="IMG_1435 2.JPG" alt="โลโก้ของฉัน">
+      Namrat
+    </div>
+    <nav>
+      <a href="#about">ประวัติส่วนตัว</a>
+      <a href="#contact">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <!-- ---------- HERO ---------- -->
+  <section class="hero">
+    <h1>ธรรพ์ธกร นามรัตน์</h1>
+    <p>สวัสดีครับ ผมเป็นคนชอบการค้นคว้าสิ่งใหม่ๆและชอบการใช้เทคโนโลยีในการหาความรู้ใหม่ๆอยู่ตลอดเวลา</p>
+    <button class="btn" onclick="document.querySelector('#about').scrollIntoView({behavior:'smooth'})">ดูประวัติของผม</button>
+  </section>
+
+  <!-- ---------- ABOUT ---------- -->
+  <section id="about">
+    <h2>ประวัติส่วนตัว</h2>
+
+    <!-- รูปภาพส่วนตัว -->
+    <div class="profile-photo">
+      <img src="IMG_7050.JPG" alt="รูปภาพส่วนตัวของ Namrat">
+    </div>
+
+    <p>ผมเป็นคนชอบลองผิดลองถูก ชอบการหาอะไรใหม่ๆทำตลอด เป็นคนชอบท้าทาย ชอบแก้ปัญหา และพร้อมเปิดรับความรู้ใหม่ๆอยู่ตลอดเวลา การค้นคว้าเกี่ยวกับเรื่องเทคโนโลยีต่างๆเป็นความชอบของผม</p>
+  </section>
+
+  <!-- ---------- CONTACT ---------- -->
+  <section id="contact">
+    <h2>ติดต่อ</h2>
+    <form onsubmit="event.preventDefault(); alert('ขอบคุณที่ติดต่อมา! ผมจะตอบกลับโดยเร็วที่สุดครับ :)');">
+      <label>📧 theamtn2547@gmail.com</label>
+      <label>📞 092-237-9475</label>
+      <label>💬 thxxmtn</label>
+      <button type="submit">ส่งข้อความ</button>
+    </form>
+  </section>
+
+  <!-- ---------- FOOTER ---------- -->
+  <footer>
+    © 2025 Namrat | All rights reserved.
+  </footer>
+
+</body>
+</html>
